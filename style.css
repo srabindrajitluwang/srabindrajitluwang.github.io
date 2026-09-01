@@ -41,13 +41,13 @@ li{margin-bottom:8px}
   margin:4px 0 18px 26px}
 @media(max-width:560px){.portrait{float:none;display:block;margin:0 auto 20px}}
 
+.tagline{font-size:17px;color:var(--muted);margin:-8px 0 22px}
 .stat{color:var(--text)}
 .find a{white-space:nowrap}
 .find .dot{color:var(--muted);margin:0 8px}
 
 .pubs p{margin-bottom:14px}
 .pubs em{color:var(--muted)}
-
 .cv p{margin-bottom:10px}
 
 /* contact form */
