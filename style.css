@@ -68,3 +68,9 @@ footer{border-top:1px solid var(--border);margin-top:40px}
   .masthead-inner{flex-direction:column;align-items:flex-start}
   .header-right{align-items:flex-start;width:100%}
 }
+
+/* publication list refinements */
+.pubs .j{color:var(--muted);font-size:14px;font-weight:600;display:inline-block;min-width:34px}
+.pubs .doi{font-size:14px}
+.note{font-size:15px;color:var(--muted);margin-bottom:22px}
+.themes h2{margin-top:26px}
